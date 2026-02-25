@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- SEO -->
+    <title>GastyWebs | Desarrollo Web Premium & Aplicaciones a Medida</title>
+    <meta name="description"
+        content="Gastón Coria — Desarrollador Web & Apps en Lanús. Creamos páginas web, aplicaciones PWA y sistemas a medida con tecnología de vanguardia. Potenciá tu negocio digital." />
+    <meta name="keywords"
+        content="GastyWebs, desarrollo web, aplicaciones, PWA, sistemas a medida, diseño web, Lanús, Buenos Aires, React, Vite, Supabase, desarrollador web Argentina" />
+    <meta name="author" content="Gastón Coria - GastyWebs" />
+    <link rel="canonical" href="https://gastywebs.vercel.app/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://gastywebs.vercel.app/" />
+    <meta property="og:title" content="GastyWebs | Desarrollo Web Premium & Aplicaciones a Medida" />
+    <meta property="og:description"
+        content="Desarrollo web premium y aplicaciones a medida. Experiencias digitales únicas que impulsan tu negocio." />
+    <meta property="og:site_name" content="GastyWebs" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://gastywebs.vercel.app/" />
+    <meta property="twitter:title" content="GastyWebs | Desarrollo Web Premium & Apps a Medida" />
+    <meta property="twitter:description"
+        content="Desarrollo web premium y aplicaciones a medida. Experiencias digitales únicas." />
+
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0a0a0d" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+
+    <!-- DNS Prefetch & Preconnect for speed -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    <link rel="dns-prefetch" href="https://unpkg.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Critical CSS loaded first -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Fonts with display=swap for fast text render -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet" />
+    </noscript>
+
+    <!-- Lucide Icons - deferred -->
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+
+<body>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- NAVIGATION                                  -->
+    <!-- ═══════════════════════════════════════════ -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Gasty<span class="logo-accent">Webs</span></span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#servicios" class="nav-link" data-section="servicios">Servicios</a>
+                <a href="#proyectos" class="nav-link" data-section="proyectos">Proyectos</a>
+                <a href="#tecnologias" class="nav-link" data-section="tecnologias">Tecnologías</a>
+                <a href="#sobre-mi" class="nav-link" data-section="sobre-mi">Sobre Mí</a>
+                <a href="#contacto" class="nav-cta-btn" id="nav-cta">
+                    <span>Contactame</span>
+                    <i data-lucide="arrow-right" class="cta-arrow"></i>
+                </a>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Menú de navegación">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-inner">
+            <a href="#servicios" class="mobile-link" data-close-menu>Servicios</a>
+            <a href="#proyectos" class="mobile-link" data-close-menu>Proyectos</a>
+            <a href="#tecnologias" class="mobile-link" data-close-menu>Tecnologías</a>
+            <a href="#sobre-mi" class="mobile-link" data-close-menu>Sobre Mí</a>
+            <a href="#contacto" class="mobile-link cta" data-close-menu>Contactame →</a>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- HERO SECTION                                -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="hero" class="hero-section">
+        <!-- Animated background elements -->
+        <div class="hero-bg">
+            <div class="hero-gradient-orb orb-1"></div>
+            <div class="hero-gradient-orb orb-2"></div>
+            <div class="hero-gradient-orb orb-3"></div>
+            <div class="hero-grid-bg"></div>
+            <div class="hero-noise"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <!-- Badge -->
+                <div class="hero-badge" id="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Disponible para nuevos proyectos</span>
+                </div>
+
+                <!-- Heading -->
+                <h1 class="hero-title" id="hero-title">
+                    <span class="title-line">Transformo ideas en</span>
+                    <span class="title-line">
+                        <span class="gradient-text">experiencias digitales</span>
+                    </span>
+                    <span class="title-line">extraordinarias</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="hero-subtitle" id="hero-subtitle">
+                    Desarrollo web premium, aplicaciones PWA y sistemas a medida.
+                    <br class="subtitle-break" />
+                    Tecnología de vanguardia para impulsar tu negocio al siguiente nivel.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="hero-ctas" id="hero-ctas">
+                    <a href="#proyectos" class="btn-primary" id="hero-btn-projects">
+                        <span>Ver Proyectos</span>
+                        <i data-lucide="arrow-down-right" class="btn-icon"></i>
+                    </a>
+                    <a href="https://wa.me/5491164246726?text=Hola%20Gastón!%20Vi%20tu%20web%20y%20me%20interesa%20un%20proyecto"
+                        target="_blank" rel="noopener noreferrer" class="btn-secondary" id="hero-btn-whatsapp">
+                        <i data-lucide="message-circle" class="btn-icon"></i>
+                        <span>Hablemos por WhatsApp</span>
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="hero-stats" id="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Proyectos entregados</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">0</span><span class="stat-plus">%</span>
+                        <span class="stat-label">Clientes satisfechos</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="24">0</span><span class="stat-plus">/7</span>
+                        <span class="stat-label">Soporte continuo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating code snippet -->
+            <div class="hero-visual" id="hero-visual">
+                <div class="code-window">
+                    <div class="code-header">
+                        <div class="code-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="code-filename">gastywebs.js</span>
+                    </div>
+                    <pre class="code-body"><code><span class="code-keyword">const</span> <span class="code-var">gastyWebs</span> = {
+  <span class="code-prop">nombre</span>: <span class="code-string">"Gastón Coria"</span>,
+  <span class="code-prop">rol</span>: <span class="code-string">"Full-Stack Developer"</span>,
+  <span class="code-prop">ubicación</span>: <span class="code-string">"Lanús, Buenos Aires"</span>,
+  <span class="code-prop">pasión</span>: <span class="code-string">"Crear soluciones digitales"</span>,
+  
+  <span class="code-func">crearProyecto</span>(<span class="code-param">idea</span>) {
+    <span class="code-keyword">return</span> <span class="code-var">idea</span>
+      .<span class="code-func">diseñar</span>()
+      .<span class="code-func">desarrollar</span>()
+      .<span class="code-func">desplegar</span>() <span class="code-comment">// 🚀</span>
+  }
+};</code></pre>
+                </div>
+                <!-- Floating tech badges -->
+                <div class="floating-badge badge-react">
+                    <span>⚛️ React</span>
+                </div>
+                <div class="floating-badge badge-python">
+                    <span>🐍 Python</span>
+                </div>
+                <div class="floating-badge badge-ai">
+                    <span>🤖 IA</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator" id="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-dot"></div>
+            </div>
+            <span class="scroll-text">Scrolleá para explorar</span>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- SERVICES SECTION                            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="servicios" class="section services-section">
+        <div class="section-container">
+            <!-- Section header -->
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">
+                    <i data-lucide="zap" class="tag-icon"></i>
+                    Servicios
+                </span>
+                <h2 class="section-title">
+                    Soluciones digitales que
+                    <span class="gradient-text">impulsan tu negocio</span>
+                </h2>
+                <p class="section-subtitle">
+                    Desde una landing page hasta un sistema completo, desarrollo la solución perfecta para tu necesidad.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-grid">
+                <!-- Service 1: Web Development -->
+                <div class="service-card" data-animate="fade-up" data-delay="100">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon-glow"></div>
+                        <i data-lucide="monitor" class="service-icon"></i>
+                    </div>
+                    <h3 class="service-title">Páginas Web Premium</h3>
+                    <p class="service-description">
+                        Sitios web de alto impacto, optimizados para SEO y conversión.
+                        Diseño responsivo que se ve impecable en cualquier dispositivo.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check" class="feature-check"></i> Landing pages de alta conversión</li>
+                        <li><i data-lucide="check" class="feature-check"></i> Diseño responsive premium</li>
+                        <li><i data-lucide="check" class="feature-check"></i> Optimización SEO incluida</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: PWA / Apps -->
+                <div class="service-card" data-animate="fade-up" data-delay="200">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon-glow violet"></div>
+                        <i data-lucide="smartphone" class="service-icon violet"></i>
+                    </div>
+                    <h3 class="service-title">Aplicaciones Web (PWA)</h3>
+                    <p class="service-description">
+                        Apps progresivas que funcionan como nativas. Se instalan en el celular,
+                        funcionan offline y brindan una experiencia de usuario superior.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check" class="feature-check violet"></i> Instalables en cualquier
+                            dispositivo</li>
+                        <li><i data-lucide="check" class="feature-check violet"></i> Funcionamiento offline</li>
+                        <li><i data-lucide="check" class="feature-check violet"></i> Notificaciones push</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Custom Systems -->
+                <div class="service-card" data-animate="fade-up" data-delay="300">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon-glow magenta"></div>
+                        <i data-lucide="cpu" class="service-icon magenta"></i>
+                    </div>
+                    <h3 class="service-title">Sistemas a Medida</h3>
+                    <p class="service-description">
+                        Software personalizado para tu negocio. Automatizaciones, paneles de control,
+                        gestión de datos y más. Tu idea, hecha realidad.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check" class="feature-check magenta"></i> Paneles de administración</li>
+                        <li><i data-lucide="check" class="feature-check magenta"></i> Automatizaciones inteligentes</li>
+                        <li><i data-lucide="check" class="feature-check magenta"></i> Integración con APIs e IA</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: UX/UI Design -->
+                <div class="service-card" data-animate="fade-up" data-delay="400">
+                    <div class="service-icon-wrapper">
+                        <div class="service-icon-glow green"></div>
+                        <i data-lucide="palette" class="service-icon green"></i>
+                    </div>
+                    <h3 class="service-title">Diseño UX/UI</h3>
+                    <p class="service-description">
+                        Interfaces que enamoran. Diseño centrado en el usuario con atención
+                        al detalle para crear experiencias memorables.
+                    </p>
+                    <ul class="service-features">
+                        <li><i data-lucide="check" class="feature-check green"></i> Prototipado interactivo</li>
+                        <li><i data-lucide="check" class="feature-check green"></i> Diseño centrado en el usuario</li>
+                        <li><i data-lucide="check" class="feature-check green"></i> Animaciones y micro-interacciones
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- PROJECTS SECTION                            -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="proyectos" class="section projects-section">
+        <div class="section-container">
+            <!-- Section header -->
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">
+                    <i data-lucide="layers" class="tag-icon"></i>
+                    Portfolio
+                </span>
+                <h2 class="section-title">
+                    Proyectos que hablan
+                    <span class="gradient-text">por sí solos</span>
+                </h2>
+                <p class="section-subtitle">
+                    Cada proyecto es una historia de dedicación, innovación y resultados. Mirá lo que puedo hacer por
+                    vos.
+                </p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: Fútbol Fácil -->
+                <div class="project-card" data-animate="fade-up" data-delay="100"
+                    data-gallery='[{"type":"image","src":"assets/images/logo-futbol-facil.png"},{"type":"video","src":"assets/images/videoFF.mp4"}]'>
+                    <div class="project-image-wrapper">
+                        <img src="assets/images/logo-futbol-facil.png" alt="Fútbol Fácil — PWA para organizar partidos"
+                            class="project-image" loading="lazy" width="600" height="375" />
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Supabase</span>
+                                <span class="project-tag">PWA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Fútbol Fácil</h3>
+                        <p class="project-description">
+                            PWA para organizar partidos de fútbol. Gestión de equipos, jugadores,
+                            estadísticas en tiempo real, votación de MVP y sistema de torneos.
+                        </p>
+                        <div class="project-links">
+                            <button class="project-detail-btn" onclick="openGallery(this)">
+                                <i data-lucide="images" class="project-link-icon"></i>
+                                Ver Detalles
+                            </button>
+                            <a href="https://futbol-facil.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                class="project-link-btn">
+                                <i data-lucide="external-link" class="project-link-icon"></i>
+                                Ver en vivo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Bio Hacker App -->
+                <div class="project-card" data-animate="fade-up" data-delay="200"
+                    data-gallery='[{"type":"image","src":"assets/images/logo.png"},{"type":"image","src":"assets/images/BIO1.png"},{"type":"image","src":"assets/images/BIO2.png"}]'>
+                    <div class="project-image-wrapper">
+                        <img src="assets/images/logo.png" alt="Bio Hacker App — Aplicación de biohacking"
+                            class="project-image" loading="lazy" width="600" height="375" />
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">FastAPI</span>
+                                <span class="project-tag">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Bio Hacker App</h3>
+                        <p class="project-description">
+                            Aplicación de biohacking con seguimiento de protocolos, métricas de salud,
+                            backend en Python/FastAPI e integración con inteligencia artificial.
+                        </p>
+                        <div class="project-links">
+                            <button class="project-detail-btn" onclick="openGallery(this)">
+                                <i data-lucide="images" class="project-link-icon"></i>
+                                Ver Detalles
+                            </button>
+                            <a href="https://bio-hacker-app.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                class="project-link-btn">
+                                <i data-lucide="external-link" class="project-link-icon"></i>
+                                Ver en vivo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Cerámicas P.A.H.M.A. -->
+                <div class="project-card" data-animate="fade-up" data-delay="300"
+                    data-gallery='[{"type":"image","src":"assets/images/ceramicas1.png"},{"type":"image","src":"assets/images/ceramicas2.png"},{"type":"image","src":"assets/images/ceramicas3.png"},{"type":"image","src":"assets/images/ceramicas4.png"},{"type":"image","src":"assets/images/ceramicas5.png"}]'>
+                    <div class="project-image-wrapper">
+                        <img src="assets/images/ceramicas1.png" alt="Cerámicas P.A.H.M.A. — Web app de cerámicas"
+                            class="project-image" loading="lazy" width="600" height="375" />
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Vite</span>
+                                <span class="project-tag">PWA</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Cerámicas P.A.H.M.A.</h3>
+                        <p class="project-description">
+                            Web app para negocio de venta de cerámicas y porcelanatos. Catálogo de productos,
+                            galería visual y diseño orientado a la conversión comercial.
+                        </p>
+                        <div class="project-links">
+                            <button class="project-detail-btn" onclick="openGallery(this)">
+                                <i data-lucide="images" class="project-link-icon"></i>
+                                Ver Detalles
+                            </button>
+                            <a href="https://ceramicas-web-pahma.vercel.app/" target="_blank" rel="noopener noreferrer"
+                                class="project-link-btn">
+                                <i data-lucide="external-link" class="project-link-icon"></i>
+                                Ver en vivo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- TECHNOLOGIES SECTION                        -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="tecnologias" class="section tech-section">
+        <div class="section-container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">
+                    <i data-lucide="code-2" class="tag-icon"></i>
+                    Stack Tecnológico
+                </span>
+                <h2 class="section-title">
+                    Herramientas que
+                    <span class="gradient-text">potencian resultados</span>
+                </h2>
+                <p class="section-subtitle">
+                    Trabajo con las tecnologías más modernas del mercado para crear productos rápidos, seguros y
+                    escalables.
+                </p>
+            </div>
+
+            <div class="tech-grid">
+                <!-- Frontend -->
+                <div class="tech-category" data-animate="fade-up" data-delay="100">
+                    <h3 class="tech-category-title">
+                        <span class="tech-category-dot cyan"></span>
+                        Frontend
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-icon">⚛️</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">React</span>
+                                <span class="tech-item-desc">Interfaces dinámicas</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">⚡</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">Vite</span>
+                                <span class="tech-item-desc">Build ultrarrápido</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🟨</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">JavaScript</span>
+                                <span class="tech-item-desc">Lógica del cliente</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🎨</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">CSS / Tailwind</span>
+                                <span class="tech-item-desc">Estilos premium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="tech-category" data-animate="fade-up" data-delay="200">
+                    <h3 class="tech-category-title">
+                        <span class="tech-category-dot violet"></span>
+                        Backend & Database
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🐍</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">Python / FastAPI</span>
+                                <span class="tech-item-desc">APIs de alto rendimiento</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🔥</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">Supabase</span>
+                                <span class="tech-item-desc">Backend as a Service</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🐘</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">PostgreSQL</span>
+                                <span class="tech-item-desc">Base de datos robusta</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🌐</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">Node.js</span>
+                                <span class="tech-item-desc">Server-side JS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & AI -->
+                <div class="tech-category" data-animate="fade-up" data-delay="300">
+                    <h3 class="tech-category-title">
+                        <span class="tech-category-dot magenta"></span>
+                        IA & Herramientas
+                    </h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🤖</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">ChatGPT / Gemini</span>
+                                <span class="tech-item-desc">IA generativa</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🧠</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">GitHub Copilot</span>
+                                <span class="tech-item-desc">Asistente de código IA</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">🚀</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">Vercel</span>
+                                <span class="tech-item-desc">Deployment instantáneo</span>
+                            </div>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-item-icon">📦</div>
+                            <div class="tech-item-info">
+                                <span class="tech-item-name">Git / GitHub</span>
+                                <span class="tech-item-desc">Control de versiones</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- ABOUT SECTION                               -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="sobre-mi" class="section about-section">
+        <div class="section-container">
+            <div class="about-grid">
+                <!-- Photo / Visual -->
+                <div class="about-visual" data-animate="fade-right">
+                    <div class="about-photo-wrapper">
+                        <div class="about-photo-glow"></div>
+                        <div class="about-photo-placeholder">
+                            <img src="assets/images/mi imagen.jpg" alt="Gastón Coria — Desarrollador Web & Apps"
+                                class="about-photo-img" loading="lazy" width="350" height="420" />
+                        </div>
+                        <!-- Decorative elements -->
+                        <div class="about-badge-experience">
+                            <span class="badge-exp-icon">💻</span>
+                            <div>
+                                <span class="badge-exp-title">Desarrollador</span>
+                                <span class="badge-exp-subtitle">Full-Stack</span>
+                            </div>
+                        </div>
+                        <div class="about-badge-location">
+                            <i data-lucide="map-pin" class="badge-loc-icon"></i>
+                            <span>Lanús, Buenos Aires</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info -->
+                <div class="about-content" data-animate="fade-left">
+                    <span class="section-tag">
+                        <i data-lucide="user" class="tag-icon"></i>
+                        Sobre Mí
+                    </span>
+                    <h2 class="section-title about-title">
+                        Gastón Coria
+                    </h2>
+                    <p class="about-role gradient-text">Desarrollador Web & Apps</p>
+
+                    <div class="about-text">
+                        <p>
+                            Soy un desarrollador web con un perfil híbrido que combina el mundo tech con
+                            el entrenamiento personal. Esta dualidad me da una perspectiva única: entiendo
+                            tanto la lógica detrás del código como las necesidades reales de los usuarios.
+                        </p>
+                        <p>
+                            Mi enfoque principal es el desarrollo de software — desde páginas web de alto
+                            impacto hasta aplicaciones complejas y sistemas a medida. Trabajo con tecnologías
+                            modernas como React, Python/FastAPI, Supabase, y herramientas de inteligencia
+                            artificial para crear soluciones que no solo se ven increíbles, sino que
+                            realmente funcionan y generan resultados.
+                        </p>
+                        <p>
+                            Cada proyecto que tomo es un compromiso: entregar calidad premium, cumplir plazos
+                            y superar expectativas. Si tenés una idea, yo la hago realidad.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon-wrapper">
+                                <i data-lucide="code" class="highlight-icon"></i>
+                            </div>
+                            <div>
+                                <span class="highlight-title">Clean Code</span>
+                                <span class="highlight-desc">Código limpio y mantenible</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon-wrapper violet">
+                                <i data-lucide="rocket" class="highlight-icon"></i>
+                            </div>
+                            <div>
+                                <span class="highlight-title">Performance</span>
+                                <span class="highlight-desc">Aplicaciones ultra rápidas</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon-wrapper magenta">
+                                <i data-lucide="shield-check" class="highlight-icon"></i>
+                            </div>
+                            <div>
+                                <span class="highlight-title">Compromiso</span>
+                                <span class="highlight-desc">Entrega en tiempo y forma</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- CONTACT SECTION                             -->
+    <!-- ═══════════════════════════════════════════ -->
+    <section id="contacto" class="section contact-section">
+        <div class="section-container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-animate="fade-right">
+                    <span class="section-tag">
+                        <i data-lucide="mail" class="tag-icon"></i>
+                        Contacto
+                    </span>
+                    <h2 class="section-title contact-title">
+                        ¿Tenés un proyecto
+                        <span class="gradient-text">en mente?</span>
+                    </h2>
+                    <p class="contact-subtitle">
+                        Contame tu idea y armamos juntos la mejor solución digital para tu negocio.
+                        La primera consulta es sin compromiso.
+                    </p>
+
+                    <div class="contact-methods">
+                        <a href="https://wa.me/5491164246726?text=Hola%20Gastón!%20Vi%20tu%20web%20y%20me%20interesa%20un%20proyecto"
+                            target="_blank" rel="noopener noreferrer" class="contact-method whatsapp">
+                            <div class="contact-method-icon whatsapp">
+                                <i data-lucide="message-circle"></i>
+                            </div>
+                            <div class="contact-method-info">
+                                <span class="contact-method-label">WhatsApp</span>
+                                <span class="contact-method-value">+54 11 6424-6726</span>
+                            </div>
+                            <i data-lucide="arrow-up-right" class="contact-method-arrow"></i>
+                        </a>
+
+                        <a href="mailto:gastoncoria53@gmail.com" class="contact-method email">
+                            <div class="contact-method-icon email">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-method-info">
+                                <span class="contact-method-label">Email</span>
+                                <span class="contact-method-value">gastoncoria53@gmail.com</span>
+                            </div>
+                            <i data-lucide="arrow-up-right" class="contact-method-arrow"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/gastycoria.ok/" target="_blank" rel="noopener noreferrer"
+                            class="contact-method instagram">
+                            <div class="contact-method-icon instagram">
+                                <i data-lucide="instagram"></i>
+                            </div>
+                            <div class="contact-method-info">
+                                <span class="contact-method-label">Instagram</span>
+                                <span class="contact-method-value">@gastycoria.ok</span>
+                            </div>
+                            <i data-lucide="arrow-up-right" class="contact-method-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper" data-animate="fade-left">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="form-name" class="form-label">Nombre</label>
+                            <input type="text" id="form-name" class="form-input" placeholder="Tu nombre" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email" class="form-label">Email</label>
+                            <input type="email" id="form-email" class="form-input" placeholder="tu@email.com"
+                                required />
+                        </div>
+                        <div class="form-group">
+                            <label for="form-project" class="form-label">Tipo de proyecto</label>
+                            <select id="form-project" class="form-input form-select">
+                                <option value="">Seleccioná una opción</option>
+                                <option value="web">Página Web</option>
+                                <option value="pwa">Aplicación PWA</option>
+                                <option value="sistema">Sistema a Medida</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message" class="form-label">Mensaje</label>
+                            <textarea id="form-message" class="form-input form-textarea"
+                                placeholder="Contame sobre tu proyecto..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary form-submit" id="form-submit">
+                            <span>Enviar Mensaje</span>
+                            <i data-lucide="send" class="btn-icon"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════ -->
+    <!-- FOOTER                                      -->
+    <!-- ═══════════════════════════════════════════ -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">Gasty<span class="logo-accent">Webs</span></span>
+                    </a>
+                    <p class="footer-tagline">Transformando ideas en experiencias digitales extraordinarias.</p>
+                </div>
+                <div class="footer-nav">
+                    <a href="#servicios" class="footer-link">Servicios</a>
+                    <a href="#proyectos" class="footer-link">Proyectos</a>
+                    <a href="#tecnologias" class="footer-link">Tecnologías</a>
+                    <a href="#sobre-mi" class="footer-link">Sobre Mí</a>
+                    <a href="#contacto" class="footer-link">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p class="footer-copy">© 2026 GastyWebs — Gastón Coria. Todos los derechos reservados.</p>
+                <p class="footer-made">Hecho con <span class="footer-heart">♥</span> en Lanús, Buenos Aires</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5491164246726?text=Hola%20Gastón!%20Vi%20tu%20web%20y%20me%20interesa%20un%20proyecto"
+        target="_blank" rel="noopener noreferrer" class="whatsapp-float" id="whatsapp-float"
+        aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32" class="whatsapp-svg">
+            <path
+                d="M16.004 0h-.008C7.174 0 0 7.176 0 16.004c0 3.502 1.14 6.742 3.072 9.37L1.062 31.44l6.256-2.004c2.51 1.66 5.508 2.564 8.686 2.564C24.826 32 32 24.826 32 16.004 32 7.176 24.826 0 16.004 0zm9.508 22.604c-.396 1.116-1.95 2.042-3.194 2.312-.854.182-1.966.328-5.716-1.228-4.8-1.99-7.89-6.862-8.13-7.182-.23-.32-1.91-2.546-1.91-4.856s1.212-3.448 1.642-3.92c.35-.384.922-.576 1.47-.576.178 0 .338.008.482.016.43.018.644.044.928.718.354.842 1.216 2.976 1.322 3.192.108.218.216.516.066.818-.14.31-.264.448-.482.698-.218.25-.426.44-.644.71-.198.234-.422.486-.176.926.246.43 1.094 1.804 2.35 2.922 1.616 1.438 2.978 1.886 3.402 2.094.32.156.702.126.958-.156.326-.36.726-.956 1.134-1.544.29-.42.656-.472.998-.318.346.146 2.186 1.032 2.56 1.22.376.188.626.276.718.434.09.156.09.896-.306 2.014z"
+                fill="currentColor" />
+        </svg>
+        <span class="whatsapp-pulse"></span>
+    </a>
+    <!-- Gallery Modal -->
+    <div class="gallery-modal" id="gallery-modal" aria-hidden="true">
+        <div class="gallery-backdrop" onclick="closeGallery()"></div>
+        <div class="gallery-container">
+            <button class="gallery-close" onclick="closeGallery()" aria-label="Cerrar galería">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="gallery-content" id="gallery-content">
+                <!-- Slides injected by JS -->
+            </div>
+            <button class="gallery-nav gallery-prev" onclick="galleryNav(-1)" aria-label="Anterior">
+                <i data-lucide="chevron-left"></i>
+            </button>
+            <button class="gallery-nav gallery-next" onclick="galleryNav(1)" aria-label="Siguiente">
+                <i data-lucide="chevron-right"></i>
+            </button>
+            <div class="gallery-counter" id="gallery-counter"></div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
